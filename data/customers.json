@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Sato Jiro",
+    "email": "sato.jiro@example.com",
+    "plan": "premium",
+    "registered_date": "2023-05-20T10:00:00"
+  },
+  {
+    "id": 2,
+    "name": "Suzuki Hanako",
+    "email": "hanako.suzuki@example.com",
+    "plan": "standard",
+    "registered_date": "2024-08-15T14:30:00"
+  },
+  {
+    "id": 3,
+    "name": "Takahashi Saburo",
+    "email": "saburo.t@example.net",
+    "plan": "free",
+    "registered_date": "2025-01-10T18:00:00"
+  }
+]
